@@ -4,10 +4,7 @@
 
 Backend: [renoxa-backend](https://github.com/TheRJHub/renoxa-backend)
 
-## Screenshot
-
 <!-- Add a screenshot or GIF of the chat page here, e.g. docs/screenshot.png -->
-_Screenshot coming soon._
 
 ## Features
 
